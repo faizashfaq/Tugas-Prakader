@@ -1,0 +1,158 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins',sans-serif;
+    background: #f7e2f8;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    position: inherit;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background-color: #cea7e2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+.navbar a {
+    font-size: 18px;
+    font-weight: 550;
+    color: white;
+    margin: 0 20px;
+    border-bottom: 3px;
+    transition: 0.3s ease;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+.navbar a:hover,
+.navbar a.active {
+    color: #2980b9;
+    border-bottom: 4px solid #2980b9;
+}
+
+/* Container */
+.container {
+    max-width: 80%;
+    margin: 50px auto;
+    padding: 40px;
+    background: #fdfcf5;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 40px;
+}
+
+/* Headings */
+h1 {
+    font-size: 25px;
+    color: #2c3e50;
+    margin: 1px;
+}
+
+h2 {
+    font-size: 25px;
+    color: #7d2fa1;
+    margin-top: 10px;
+}
+
+/* Profil */
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 100px;
+    box-shadow: 0 3px 20px rgba(0,0,0,0.5);
+}
+
+.container p{
+    font-size: 18px;
+    margin: 1px;
+}
+
+/* List */
+ul {
+    font-size: 18px;
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+table thead {
+    background-color: #c77cd6;
+    color: white;
+}
+
+/* Links */
+.container a {
+    color: #c77cd6;
+    text-decoration: none;
+    text-decoration-line: none;
+    transition: 0.3s ease;
+}
+
+.container a:hover,
+.navbar a.active {
+    color: #2980b9;
+    border-bottom: 3px solid #2980b9;
+}
+
+/* Footer */
+.footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    padding: 20px 0;
+    background-color: #cea7e2;
+}
+
+.footer .social-media {
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+
+.footer .social-media img {
+    width: 30px;
+    margin: 0 8px;
+}
+
+.footer p {
+    font-size: 13px;
+    margin: 5px;
+}
