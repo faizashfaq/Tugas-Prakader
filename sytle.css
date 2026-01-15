@@ -12,7 +12,7 @@ body {
     padding: 0;
 }
 
-/* Navbar */
+/* Navbar */    
 .navbar {
     position: inherit;
     top: 0;
@@ -36,7 +36,7 @@ body {
 .navbar a {
     font-size: 18px;
     font-weight: 550;
-    color: white;
+    color: rgb(255, 255, 255);
     margin: 0 20px;
     border-bottom: 3px;
     transition: 0.3s ease;
